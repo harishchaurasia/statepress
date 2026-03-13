@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "State Press",
+    "slug": "statepress",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "statepress",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.statepress.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#8C1D40"
+      },
+      "package": "com.statepress.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-web-browser"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

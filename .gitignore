@@ -1,0 +1,32 @@
+node_modules/
+dist/
+.expo/
+ios/
+android/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+!.vscode/settings.json
+.idea/
+
+# Python
+tools/.venv/
+tools/__pycache__/
+*.pyc
+
+# Shell history
+.zsh_history
+
+# Build artifacts
+*.log
+npm-debug.log*
